@@ -8,7 +8,7 @@ dependencies = [
     "duckdb>=2.0.0",
     "global-land-mask>=1.0.0",
     "h3>=4.0",
-    "pyarrow>=26.0.0",
+    "pyarrow>=26.0.1",
     "requests>=2.32",
 ]
 
